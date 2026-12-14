@@ -18,9 +18,16 @@ Se creó la cuenta en GitHub con el correo correspondiente, seleccionando el pla
 ### 2. Creación del Repositorio Remoto (`AI_Project`)
 Desde el panel principal de GitHub se creó el repositorio público `AI_Project`, inicializado con un archivo `README.md` en la rama `main`.
 
-### 3. Clonación Local y Configuración en Visual Studio Code
+### 3. Creacion del codigo con copilot:
+
+<img width="1860" height="912" alt="image" src="https://github.com/user-attachments/assets/6f3d4db8-f48b-4343-a262-2d26d8d43342" />
+
+
+### 4. Clonación Local y Commit: 
 Se abrió Visual Studio Code y, mediante la terminal integrada, se clonó el repositorio de manera local para comenzar a trabajar:
 
 ```bash
 git clone [https://github.com/piazamorano03/AI_Project.git](https://github.com/piazamorano03/AI_Project.git)
 cd AI_Project
+
+imagen de los commits: 
