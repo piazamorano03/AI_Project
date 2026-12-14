@@ -15,6 +15,9 @@ Este repositorio contiene el desarrollo práctico de un sistema de recomendació
 ### 1. Registro en GitHub y Activación de GitHub Copilot
 Se creó la cuenta en GitHub con el correo correspondiente, seleccionando el plan gratuito y habilitando el acceso a **GitHub Copilot** como herramienta de asistencia para el desarrollo de código.
 
+<img width="1169" height="471" alt="image" src="https://github.com/user-attachments/assets/3c0ccf78-9657-49aa-b7a9-275f0747709d" />
+
+
 ### 2. Creación del Repositorio Remoto (`AI_Project`)
 Desde el panel principal de GitHub se creó el repositorio público `AI_Project`, inicializado con un archivo `README.md` en la rama `main`.
 
@@ -25,6 +28,9 @@ Desde el panel principal de GitHub se creó el repositorio público `AI_Project`
 
 ### 4. Clonación Local y Commit: 
 Se abrió Visual Studio Code y, mediante la terminal integrada, se clonó el repositorio de manera local para comenzar a trabajar:
+
+<img width="1869" height="962" alt="image" src="https://github.com/user-attachments/assets/67fcc722-ddd2-4875-89e5-2d8bdbd833e4" />
+
 
 ```bash
 git clone [https://github.com/piazamorano03/AI_Project.git](https://github.com/piazamorano03/AI_Project.git)
